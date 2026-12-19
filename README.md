@@ -2,7 +2,7 @@
 
 # Second Opinion
 
-**[Download the Free version](https://github.com/sec0nd0pini0n/second-opinion/releases/latest)** · for Football Manager 27 on Steam, Mac and Windows · beta
+**[Download the Free version](https://github.com/sec0nd0pini0n/second-opinion/releases/latest)** · for Football Manager 27, Mac and Windows · beta
 
 Is he worth the money? What should you offer, and when should you walk away? Second Opinion adds a window to FM27 that answers while you play. Select a player and press fn+F2 on Mac or F2 on Windows, or click your club's badge on the screen.
 
@@ -58,7 +58,7 @@ The windows in the pictures are real screenshots from the game. The game uses th
 
 ## What you need
 
-- Football Manager 27 on Steam, on Mac or Windows
+- Football Manager 27 on Mac or Windows. Tested on Steam. On Epic (Windows) it should work if BepInEx works there. Not for Game Pass.
 - BepInEx 6 (IL2CPP), already installed and working. It is not included.
 - FM's In-Game Editor turned on in your save. The mod never uses it to change anything, but without it FM doesn't give players' ability and potential.
 
@@ -72,7 +72,7 @@ One download for Mac and Windows: the mod is the same for both.
 4. Open the zip and follow the read me file in the folder for your computer. The mod's folder goes into your BepInEx plugins folder:
    - Mac: `Football Manager 27/FM27-BepInEx/BepInEx/plugins`
    - Windows: `Football Manager 27\BepInEx\plugins`
-5. Start FM from Steam, load your save and press fn+F2 on Mac or F2 on Windows.
+5. Start FM, load your save and press fn+F2 on Mac or F2 on Windows.
 
 The read me files also explain how to update and remove it.
 
@@ -84,7 +84,7 @@ The read me files also explain how to update and remove it.
 
 **Do I need to start a new save?** No, it works with the save you already have.
 
-**Does it work on Epic or Game Pass?** No, only Steam for now.
+**Does it work on Epic or Game Pass?** Tested on Steam. On Epic (Windows) it should work if BepInEx works there. Game Pass: no.
 
 **Will it work after an FM update?** Not always. If a part stops working, it is switched off and the rest goes on. Look here for a new version.
 
