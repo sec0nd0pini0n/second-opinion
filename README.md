@@ -42,7 +42,7 @@ Everything in Free, plus:
 - Where to loan a player, and automatic ratings from finished loans. Your own rating always counts more.
 - The Duo window with three menu styles, the colours of your FM skin, three places for the third panel and resizing by hand
 
-![The Paid version in the game](https://i.imgur.com/9Ur1F29.png)
+![The Paid version in the game](https://i.imgur.com/5FnCRby.png)
 
 [![Get the Paid version on Ko-fi](https://i.imgur.com/UxAG1Ov.png)](https://ko-fi.com/s/7d211ab326)
 
@@ -54,7 +54,7 @@ Make a donation with PayPal on Ko-fi and you get the download right after. Try t
 ![Side by side 2](https://i.imgur.com/5MHq6sX.png)
 ![Side by side 3](https://i.imgur.com/4EOCVrK.png)
 
-The windows in the pictures are real screenshots from the game. The game uses the Heffem skin, a separate mod. Second Opinion doesn't need it and doesn't include it.
+The windows in these three pictures are real screenshots from the game. A picture that says "Mockup" is a drawing. The game uses the Heffem skin, a separate mod. Second Opinion doesn't need it and doesn't include it.
 
 ## What you need
 
