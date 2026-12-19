@@ -10,6 +10,8 @@ It only advises. It never fills in or submits an offer: every decision stays you
 
 **Available in Italian, English (UK and US), Chinese and Korean.** You can change the language in Settings.
 
+**[See Free and Paid side by side, page by page](https://sec0nd0pini0n.github.io/second-opinion/)** · [Italiano](https://sec0nd0pini0n.github.io/second-opinion/it.html) · [简体中文](https://sec0nd0pini0n.github.io/second-opinion/zh.html) · [한국어](https://sec0nd0pini0n.github.io/second-opinion/ko.html)
+
 There are two versions. **Free** is the download on this page. **Paid** has everything in Free and more. You get it with a donation on Ko-fi, which helps me keep the mod going.
 
 ## The Free version
