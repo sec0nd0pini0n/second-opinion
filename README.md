@@ -60,7 +60,6 @@ The windows in the pictures are real screenshots from the game. The game uses th
 
 - Football Manager 27 on Mac or Windows. Tested on Steam. On Epic (Windows) it should work if BepInEx works there. Not for Game Pass.
 - BepInEx 6 (IL2CPP), already installed and working. It is not included.
-- FM's In-Game Editor turned on in your save. The mod never uses it to change anything, but without it FM doesn't give players' ability and potential.
 
 ## Install the Free version
 
@@ -80,7 +79,7 @@ The read me files also explain how to update and remove it.
 
 **Does it need a special skin?** No.
 
-**Do I need the In-Game Editor?** Yes, turned on in your save. Without it the verdict, the stars, Compare and Alternatives mostly show "not known".
+**Do I need the In-Game Editor?** No. The mod finds players' ability, potential and personality by itself. A few extra hidden values (consistency, important matches, injury proneness, dirtiness, versatility) show only when the editor is on in your save; without it they say "not known".
 
 **Do I need to start a new save?** No, it works with the save you already have.
 
