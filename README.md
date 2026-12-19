@@ -31,7 +31,7 @@ Free has no adverts and no locked buttons. What it doesn't have is simply not th
 
 ## The Paid version
 
-![The Paid version](https://i.imgur.com/mXPC1MM.png)
+![The Paid version](https://i.imgur.com/SssCXyC.png)
 
 Everything in Free, plus:
 
