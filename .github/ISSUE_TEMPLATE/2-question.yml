@@ -1,0 +1,8 @@
+name: Question
+description: Something is not clear.
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes: { label: Your question, description: "Please look at the questions on the main page first." }
+    validations: { required: true }

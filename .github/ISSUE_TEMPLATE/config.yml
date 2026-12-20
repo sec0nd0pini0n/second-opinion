@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem (private)
+    url: https://github.com/sec0nd0pini0n/second-opinion/security/advisories/new
+    about: Please never report a security problem in a public issue.

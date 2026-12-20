@@ -1,0 +1,33 @@
+name: Problem
+description: Something does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Please leave out your real name, email address, folder paths and save files. Don't attach the mod's files.
+  - type: textarea
+    id: what
+    attributes: { label: What happened, and what did you expect }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: How can it be repeated }
+    validations: { required: true }
+  - type: textarea
+    id: report
+    attributes:
+      label: Report from the mod
+      description: "In Second Opinion: Settings > Help > Copy report, then paste it here. If the window doesn't open, write that."
+    validations: { required: true }
+  - type: dropdown
+    id: edition
+    attributes: { label: Version of the mod, options: [Free, Paid] }
+    validations: { required: true }
+  - type: dropdown
+    id: system
+    attributes: { label: System, options: ["Mac, Steam", "Windows, Steam", "Windows, Epic", Other] }
+    validations: { required: true }
+  - type: input
+    id: fm
+    attributes: { label: FM version, placeholder: "27.2.1" }

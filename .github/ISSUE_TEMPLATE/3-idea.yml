@@ -1,0 +1,8 @@
+name: Idea or correction
+description: Something that could be better, also a translation.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: What would be better, and why, description: "For a translation: the language, the text now and your text." }
+    validations: { required: true }
