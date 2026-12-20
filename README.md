@@ -104,4 +104,6 @@ Found a problem? Open Settings > Help > Copy report and paste it in a new issue 
 
 [![Get the Paid version on Ko-fi](https://i.imgur.com/UxAG1Ov.png)](https://ko-fi.com/s/7d211ab326)
 
+Developed by **sec0nd0pini0n** (second 0pini0n).
+
 Copyright 2026 Second Opinion
