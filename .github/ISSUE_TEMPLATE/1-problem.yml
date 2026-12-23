@@ -22,7 +22,7 @@ body:
     validations: { required: true }
   - type: dropdown
     id: edition
-    attributes: { label: Version of the mod, options: [Free, Paid] }
+    attributes: { label: Version of the mod, options: [Lite, Pro, "Older: Free or Paid"] }
     validations: { required: true }
   - type: dropdown
     id: system

@@ -1,11 +1,41 @@
 # Changelog
 
+## 0.8.0 (beta) — 2026-12-23
+
+**Windows**
+- This version has been tested on a Mac, not on Windows yet. Make a copy of your "data" folder before you update. The Windows read me file says how to report a problem
+
+**This season**
+- The Verdict page has a new card, "This season": games, goals, assists and average rating, straight from FM. Goalkeepers have clean sheets and goals against
+- One line says whether the player is above expectations, as expected or below expectations, and why. With fewer than 8 games it says "Too few games to say". It does not change the verdict
+- What FM doesn't give says "not known". The mod never guesses
+
+**Staff: scouts, physios and coaches**
+- A verdict with the same four levels as for players, worked out from the values that matter for the job, with the reasons
+- A Contract page: what to offer, your maximum and a length
+- When FM hides the values, or the job has no rule yet, the verdict is "not known" and the page says why
+
+**Offers**
+- One opening offer instead of two. It already takes the selling club's situation into account
+- No opening offer that you can't pay with your transfer budget
+
+**The window**
+- New languages: Japanese, Spanish, French and German
+- The small icon that opens the window is now our own logo, without a box behind it. If you installed a logo pack that has your club, you see your club's logo
+- This edition is now called Lite. The name stands in the version line in Settings
+- "by MERIQUE" and "About us" in Settings open our website in your browser, only when you click them
+
+**Repaired**
+- Chinese, Japanese and Korean texts could be missing or in the wrong place on a new macOS
+- The best years of a defensive midfielder end at 30, as for other outfield players, no longer at 33
+- "How to pay" and "Player plus cash" on the Offer page no longer add up to more than your maximum
+
 ## 0.7.36 (beta) — 2026-12-20
 
 - Prestiti: a player's page shows only his own loans, also when another player had his place in FM's list in another save (FM's own number decides first)
 - A value FM doesn't give is no longer guessed: room to grow is "not known" when ability or potential is missing; in Obiettivi an unknown age is shown as "not known" and is no longer counted as young
 - Contract renewal: when his current wage is not known, the whole new wage is no longer counted as a raise against the wage budget; the card says the wage is not known instead
-- A ticked row is no longer matched to one of your players by the surname alone: only the full name or "K. Mitoma" counts
+- A ticked row is no longer matched to one of your players by the surname alone: only the full name or the initial with the surname counts
 - Lighter in FM's menus: the check for FM processing days no longer searches the game outside a career, and searches less often when it finds nothing
 - Chinese and Korean: three texts read more clearly
 - The file's own version number now matches the mod's (it said 0.7.1)

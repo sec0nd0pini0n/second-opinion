@@ -1,22 +1,23 @@
-![Second Opinion](https://i.imgur.com/1ygIRvf.png)
+![Second Opinion](https://merique.digital/img/second-opinion/0.8/cover.png)
 
 # Second Opinion
 
-**[Download the Free version](https://github.com/sec0nd0pini0n/second-opinion/releases/latest)** · for Football Manager 27, Mac and Windows · beta
+**[Download the Lite version](https://github.com/sec0nd0pini0n/second-opinion/releases/latest)** · for Football Manager 27, Mac and Windows · beta
 
-Is he worth the money? What should you offer, and when should you walk away? Second Opinion adds a window to FM27 that answers while you play. Select a player and press fn+F2 on Mac or F2 on Windows, or click your club's badge on the screen.
+Is he worth the money? What should you offer, and when should you walk away? Second Opinion adds a window to FM27 that answers while you play. Select a player and press fn+F2 on Mac or F2 on Windows, or click the small icon on the screen.
 
 It only advises. It never fills in or submits an offer: every decision stays yours. What FM doesn't say is shown as "not known", never guessed.
 
-**Available in Italian, English (UK and US), Chinese and Korean.** You can change the language in Settings.
+**Available in Italian, English (UK and US), Chinese, Korean, Japanese, Spanish, French and German.** You can change the language in Settings.
 
-There are two versions. **Free** is the download on this page. **Paid** has everything in Free and more. You get it with a donation on Ko-fi, which helps me keep the mod going.
+There are two versions. **Lite** is free: it is the download on this page. **Pro** has everything in Lite and more. You get it on Ko-fi. Before 0.8 they were called Free and Paid. If you already have Paid, Pro is its new name and the new version is free for you.
 
-## The Free version
+## The Lite version
 
-![The Free version](https://i.imgur.com/XCe0qjM.png)
+![The verdict in Lite](https://merique.digital/img/second-opinion/0.8/verdict-lite.png)
 
 - A verdict on the player, with the reasons
+- His season: games, goals, assists and average rating, and whether he plays above or below expectations
 - A suggested offer, your maximum, how to split the payment, and contract and agent advice
 - Compare with your best player in the same position
 - Cheaper players of your own league who are nearly as good
@@ -24,44 +25,47 @@ There are two versions. **Free** is the download on this page. **Paid** has ever
 - History of the offers the mod has seen
 - Your FM shortlist with a quick verdict on each player
 - Squad registration rules and free places
-- Basic pages for staff
-- All the languages (Chinese and Korean not yet checked by a native speaker: corrections are welcome)
+- A verdict and contract advice for scouts, physios and coaches
+- All the languages (checked by native speakers; corrections are welcome)
 
-Free has no adverts and no locked buttons. What it doesn't have is simply not there.
+Lite has no adverts and no locked buttons on its pages. There is one link to Pro, in Settings.
 
-## The Paid version
+## The Pro version
 
-![The Paid version](https://i.imgur.com/SssCXyC.png)
+![The new design in Pro](https://merique.digital/img/second-opinion/0.8/pro-new-design.png)
 
-Everything in Free, plus:
+Everything in Lite, plus:
 
 - CA and PA numbers next to the stars
 - Alternatives from other leagues, with filters for type of player, nation and budget. It reads the clubs FM names, so not every player in the world.
 - Who could replace one of your own players
 - Choose which of your players to compare him with
 - Where to loan a player, and automatic ratings from finished loans. Your own rating always counts more.
-- The Duo window with three menu styles, the colours of your FM skin, three places for the third panel and resizing by hand
+- His injuries this season and last season, as FM gives them
+- Market signals: possible bargain, risk of overpaying, or a good time to sell
+- Compare your staff, and the season of two players side by side
+- A new design with short movements and three colour sets: Blue, Red and Black. Classic, with its menu styles and the colours of your FM skin, is still there
+- Transfer style: choose the kind of team you want, such as Wonderkids, Stars or Veterans
 
-![The Paid version in the game](https://i.imgur.com/5FnCRby.png)
+![Blue, Red and Black in Pro](https://merique.digital/img/second-opinion/0.8/pro-colours.png)
 
-[![Get the Paid version on Ko-fi](https://i.imgur.com/UxAG1Ov.png)](https://ko-fi.com/s/7d211ab326)
+[![Get the Pro version on Ko-fi](https://merique.digital/img/second-opinion/0.8/kofi-pro-button.png)](https://ko-fi.com/s/7d211ab326)
 
-Make a donation with PayPal on Ko-fi and you get the download right after. Try the Free version first: it needs the same things.
+You get it on Ko-fi, with the download right after. Try the Lite version first: it needs the same things.
 
-## Free and Paid side by side
+## Lite and Pro side by side
 
-![Side by side 1](https://i.imgur.com/FbDm2fr.png)
-![Side by side 2](https://i.imgur.com/5MHq6sX.png)
-![Side by side 3](https://i.imgur.com/4EOCVrK.png)
-
-The windows in these three pictures are real screenshots from the game. A picture that says "Mockup" is a drawing. The game uses the Heffem skin, a separate mod. Second Opinion doesn't need it and doesn't include it.
+![Offer in Lite](https://merique.digital/img/second-opinion/0.8/offer-lite.png)
+![Offer in Pro](https://merique.digital/img/second-opinion/0.8/offer-pro.png)
+![Staff verdict in Lite](https://merique.digital/img/second-opinion/0.8/staff-verdict-lite.png)
+![Staff verdict in Pro](https://merique.digital/img/second-opinion/0.8/staff-verdict-pro.png)
 
 ## What you need
 
-- Football Manager 27 on Mac or Windows. Tested on Steam. On Epic (Windows) it should work if BepInEx works there. Not for Game Pass.
+- Football Manager 27 on Mac or Windows. **Version 0.8 has been tested on a Mac with Steam, not on Windows yet.** Version 0.7.36 was tested on Windows. Windows players: make a copy of the mod's "data" folder before you update. Not tested on Epic. Not for Game Pass.
 - BepInEx 6 (IL2CPP), already installed and working. It is not included.
 
-## Install the Free version
+## Install the Lite version
 
 One download for Mac and Windows: the mod is the same for both.
 
@@ -79,11 +83,11 @@ The read me files also explain how to update and remove it.
 
 **Does it need a special skin?** No.
 
-**Do I need the In-Game Editor?** No. The mod finds players' ability, potential and personality by itself. A few extra hidden values (consistency, important matches, injury proneness, dirtiness, versatility) show only when the editor is on in your save; without it they say "not known".
+**Do I need the In-Game Editor?** No. Without it you get every page, ability, potential and personality. With it on, the mod also sees five hidden values: consistency, important matches, injury proneness, dirtiness and versatility. Four of them can lower the verdict and the suggested price. Without them, "No reliability problems" does not cover those four. After an FM update, or on a system we have not tested, ability and potential may also need the editor on once.
 
 **Do I need to start a new save?** No, it works with the save you already have.
 
-**Does it work on Epic or Game Pass?** Tested on Steam. On Epic (Windows) it should work if BepInEx works there. Game Pass: no.
+**Does it work on Epic or Game Pass?** It is made for Steam. It is not tested on Epic. Game Pass: no.
 
 **Will it work after an FM update?** Not always. If a part stops working, it is switched off and the rest goes on. Look here for a new version.
 
@@ -92,18 +96,18 @@ The read me files also explain how to update and remove it.
 ## Good to know
 
 - This is a beta. Make a copy of your save before you try any mod.
-- It collects nothing and sends nothing.
+- It collects nothing and sends none of your data. When FM starts it only checks this page for a newer version. You can turn this off in Settings.
 - It installs only its own folder. It doesn't change your saves or the game's files.
-- It saves its data in that folder, on your computer: your loan ratings and notes, the offers it has seen, and what it read about your squad and league so it opens faster. This includes ability and potential values, also in Free.
-- The download here is the Free version. Paid is only on Ko-fi.
+- It saves its data in that folder, on your computer: your loan ratings and notes, the offers it has seen, and what it read about your squad and league so it opens faster. This includes ability and potential values, also in Lite.
+- The download here is the Lite version. Pro is only on Ko-fi.
 - Not a Sports Interactive or SEGA product.
 
 Found a problem? Open Settings > Help > Copy report and paste it in a new issue on this page. It holds only versions and the mod's errors, no personal data.
 
+On Windows, please also send the file `Football Manager 27\BepInEx\LogOutput.log` by email to support@merique.digital. It can show the name of your Windows account, so don't post it here.
+
 `version.txt` on this page holds the number of the latest version.
 
-[![Get the Paid version on Ko-fi](https://i.imgur.com/UxAG1Ov.png)](https://ko-fi.com/s/7d211ab326)
-
-Developed by **sec0nd0pini0n** (second 0pini0n).
+[![Get the Pro version on Ko-fi](https://merique.digital/img/second-opinion/0.8/kofi-pro-button.png)](https://ko-fi.com/s/7d211ab326)
 
 Copyright 2026 Second Opinion
