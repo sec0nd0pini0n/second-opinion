@@ -1,10 +1,5 @@
 # Changelog
 
-## 0.8.1 (beta) — 2026-12-24
-
-- Fixed: Rules could say "not known" for about 13 seconds when Football Manager listed a competition without a name. The rules of your other competitions no longer wait for it
-- Fixed: on the Rules page, the answer beside a long rule could be written downwards, one letter under the other
-
 ## 0.8.0 (beta) — 2026-12-23
 
 **Windows**
